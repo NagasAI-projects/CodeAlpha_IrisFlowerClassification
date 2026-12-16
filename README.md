@@ -8,7 +8,7 @@ Technologies used:
 - Matplotlib
 - Scikit-learn
 - Google Colab
-Algorithm: Decision Tree Classifier
+- Algorithm: Decision Tree Classifier
 
 Dataset: Iris flower dataset
 
